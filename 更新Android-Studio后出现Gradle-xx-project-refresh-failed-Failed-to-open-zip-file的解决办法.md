@@ -1,1 +1,4 @@
-Welcome to the wiki wiki!
+![image](http://oodsaht79.bkt.clouddn.com/20170304104740153.jpg)
+解决办法： 
+新建一个项目，我们可以看到新建的是正常的。
+打开新建项目的gradle-wrapper.properties文件我们可以看到新建项目的gradle版本是不一样的修改老的
